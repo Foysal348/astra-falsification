@@ -1,0 +1,186 @@
++ git clone -q https://github.com/JDNorberto/ASTRA-NeurIPS26.git /kaggle/working/ASTRA-NeurIPS26
++ git -C /kaggle/working/ASTRA-NeurIPS26 checkout -q 72f531f16a4e5b605d7bd1ad51528864f7701d28
+authors' repo at 72f531f16a4e5b605d7bd1ad51528864f7701d28
++ /usr/bin/python3 -m pip install -q numpy==2.4.3 cvxpy==1.8.1 networkx==3.6.1 scipy==1.17.1 gurobipy pandas matplotlib clarabel osqp scs
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+bigframes 2.51.0 requires google-cloud-bigquery-storage<3.0.0,>=2.30.0, which is not installed.
+ydata-profiling 4.18.4 requires numpy<2.4,>=1.22, but you have numpy 2.4.3 which is incompatible.
+ydata-profiling 4.18.4 requires scipy<1.17,>=1.8, but you have scipy 1.17.1 which is incompatible.
+dopamine-rl 4.1.2 requires gym<=0.25.2, but you have gym 0.26.2 which is incompatible.
+moviepy 1.0.3 requires decorator<5.0,>=4.0.2, but you have decorator 5.3.1 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.36.2 which is incompatible.
+numba 0.61.2 requires numpy<2.3,>=1.24, but you have numpy 2.4.3 which is incompatible.
+gradio 6.30.0 requires pillow<13.0,>=8.0, but you have pillow 13.0.0 which is incompatible.
+VERSIONS {"numpy": "2.4.3", "cvxpy": "1.8.1", "scs": "3.3.1", "clarabel": "0.11.1", "osqp": "1.1.3", "scipy": "1.17.1", "networkx": "3.6.1", "python": "3.13.18", "machine": "x86_64", "cpu": "x86_64", "nproc": 4, "blas_threads": "1", "commit": "72f531f16a4e5b605d7bd1ad51528864f7701d28", "solvers": ["CLARABEL", "CVXOPT", "GLPK", "GLPK_MI", "GUROBI", "HIGHS", "OSQP", "SCIPY", "SCS"], "lscpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz"}
+
+################ instance table10_code_(11,6)_H: n=66, cone=False
+/kaggle/src/script.py:196: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver="CLARABEL", tol_gap_abs=1e-12, tol_gap_rel=1e-12, tol_feas=1e-12, max_iter=500)
+reference: Clarabel 1e-12 status=optimal_inaccurate obj=1.761380087785 infeas=6.2e-12 edges=128
+  GUTO_released_SCS_noaccel eps=0.0001         0.1788 Â± 0.0029 s  same_round4=False same_topo=True  frob=1.7e-03 objgap=1.5e-05 iters=100
+  ASTRA_released eps=0.0001                    0.2079 Â± 0.0382 s  same_round4=False same_topo=True  frob=7.1e-02 objgap=9.8e-05 iters=406
+  GUTO_problem_SCS_accel eps=0.0001            0.2186 Â± 0.0034 s  same_round4=False same_topo=True  frob=2.8e-04 objgap=7.7e-06 iters=125
+  GUTO_released_SCS_noaccel eps=1e-05          0.1981 Â± 0.0062 s  same_round4=False same_topo=True  frob=2.0e-04 objgap=9.3e-07 iters=125
+  ASTRA_released eps=1e-05                     0.2650 Â± 0.0165 s  same_round4=False same_topo=True  frob=9.3e-03 objgap=1.0e-05 iters=505
+  GUTO_problem_SCS_accel eps=1e-05             0.2181 Â± 0.0018 s  same_round4=False same_topo=True  frob=2.8e-04 objgap=7.7e-06 iters=125
+  GUTO_released_SCS_noaccel eps=1e-06          0.2159 Â± 0.0075 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=150
+  ASTRA_released eps=1e-06                     0.3069 Â± 0.0183 s  same_round4=False same_topo=True  frob=1.7e-03 objgap=1.3e-05 iters=617
+  GUTO_problem_SCS_accel eps=1e-06             0.3279 Â± 0.0283 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=225
+  GUTO_released_SCS_noaccel eps=1e-07          0.2384 Â± 0.0083 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=175
+  ASTRA_released eps=1e-07                     0.3656 Â± 0.0155 s  same_round4=False same_topo=True  frob=4.0e-04 objgap=6.9e-06 iters=746
+  GUTO_problem_SCS_accel eps=1e-07             0.4166 Â± 0.0146 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=325
+  GUTO_released_SCS_noaccel eps=1e-08          0.2668 Â± 0.0147 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=200
+  ASTRA_released eps=1e-08                     0.4358 Â± 0.0158 s  same_round4=False same_topo=True  frob=1.4e-04 objgap=6.8e-07 iters=883
+  GUTO_problem_SCS_accel eps=1e-08             0.4051 Â± 0.0082 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=325
+  GUTO_released_SCS_noaccel eps=1e-09          0.3202 Â± 0.0134 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=275
+  ASTRA_released eps=1e-09                     0.4927 Â± 0.0142 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1033
+  GUTO_problem_SCS_accel eps=1e-09             0.4212 Â± 0.0105 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=350
+  GUTO_released_SCS_noaccel eps=1e-10          0.4212 Â± 0.0083 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=425
+  ASTRA_released eps=1e-10                     0.5573 Â± 0.0168 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1194
+  GUTO_problem_SCS_accel eps=1e-10             0.4362 Â± 0.0036 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=375
+  GUTO_released_SCS_noaccel eps=1e-11          0.4630 Â± 0.0243 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=450
+  ASTRA_released eps=1e-11                     0.6580 Â± 0.0348 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1360
+  GUTO_problem_SCS_accel eps=1e-11             0.4911 Â± 0.0113 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=425
+  GUTO_released_SCS_noaccel eps=1e-12          5.8444 Â± 0.0662 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=7450
+  ASTRA_released eps=1e-12                     0.7110 Â± 0.0089 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1529
+  GUTO_problem_SCS_accel eps=1e-12             0.5500 Â± 0.0221 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=475
+/kaggle/working/ASTRA-NeurIPS26/code/algorithms/offline_topology_configuration.py:77: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  _ = prob.solve(solver="SCS", verbose=False, eps=eps, eps_infeas=eps, acceleration_lookback=0)
+  GUTO_released_SCS_noaccel eps=1e-13         75.5691 Â± 0.5474 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=100000
+  ASTRA_released eps=1e-13                     0.7864 Â± 0.0079 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1697
+  GUTO_problem_SCS_accel eps=1e-13           107.4207 Â± 0.6630 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=88750
+  GUTO_released_SCS_noaccel eps=2e-14         74.9503 Â± 0.5210 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=100000
+  ASTRA_released eps=2e-14                     0.8191 Â± 0.0199 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1815
+/kaggle/src/script.py:164: UserWarning: Solution may be inaccurate. Try another solver, adjusting the solver settings, or solve with verbose=True for more information.
+  prob.solve(solver=solver, **opts)
+  GUTO_problem_SCS_accel eps=2e-14           123.7128 Â± 6.6594 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=100000
+  GUTO_problem_CLARABEL default                0.3184 Â± 0.0090 s  same_round4=False same_topo=True  frob=1.4e-04 objgap=1.3e-06 iters=29
+  GUTO_problem_CLARABEL tol=1e-10              0.3600 Â± 0.0035 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=34
+  GUTO_problem_OSQP polish eps=1e-6          FAILED SolverError("Problem could not be reduced to a QP, and no conic solvers exist among candidate solvers ({'qp_solvers': ['OSQP'], 'conic_solvers': []}).")
+  GUTO_problem_OSQP polish eps=1e-9          FAILED SolverError("Problem could not be reduced to a QP, and no conic solvers exist among candidate solvers ({'qp_solvers': ['OSQP'], 'conic_solvers': []}).")
+
+SUMMARY table10_code_(11,6)_H:
+{
+ "reference": {
+  "obj": 1.7613800877846413,
+  "edges": 128,
+  "status": "optimal_inaccurate"
+ },
+ "paper_protocol_eps2e-14": {
+  "GUTO_s": 74.95031872179997,
+  "ASTRA_s": 0.819052781399978,
+  "ASTRA_speedup": 91.50853330073556,
+  "both_equal_reference": true
+ },
+ "fastest_matching_GUTO_released": {
+  "arm": "GUTO_released_SCS_noaccel eps=1e-05",
+  "mean_s": 0.19812358129998983,
+  "std_s": 0.006151306594146077
+ },
+ "fastest_matching_ASTRA_released": {
+  "arm": "ASTRA_released eps=1e-07",
+  "mean_s": 0.36559829429999124,
+  "std_s": 0.015487205244346087
+ },
+ "fastest_matching_GUTO_problem_SCS_accel": {
+  "arm": "GUTO_problem_SCS_accel eps=1e-05",
+  "mean_s": 0.21814520960001005,
+  "std_s": 0.0018219458977788688
+ },
+ "fastest_matching_GUTO_problem_CLARABEL": {
+  "arm": "GUTO_problem_CLARABEL default",
+  "mean_s": 0.3183876097000393,
+  "std_s": 0.008958783174229833
+ },
+ "fastest_matching_GUTO_problem_OSQP": null,
+ "ASTRA_speedup_vs_GUTO_released_both_at_fastest_matching": 0.5419160438900181,
+ "ASTRA_speedup_vs_GUTO_problem_SCS_accel_both_at_fastest_matching": 0.5966800529463391,
+ "ASTRA_speedup_vs_GUTO_problem_CLARABEL_both_at_fastest_matching": 0.8708673280592134
+}
+
+################ instance paper_text_6x11_H+C: n=66, cone=True
+reference: Clarabel 1e-12 status=optimal_inaccurate obj=16.217998435241 infeas=4.9e-10 edges=128
+  GUTO_released_SCS_noaccel eps=0.0001         0.2081 Â± 0.0016 s  same_round4=False same_topo=True  frob=5.3e-03 objgap=1.1e-04 iters=100
+  ASTRA_released eps=0.0001                    0.1204 Â± 0.0023 s  same_round4=False same_topo=True  frob=1.2e-01 objgap=2.0e-05 iters=148
+  GUTO_problem_SCS_accel eps=0.0001            0.2362 Â± 0.0067 s  same_round4=False same_topo=True  frob=2.4e-03 objgap=3.3e-05 iters=100
+  GUTO_released_SCS_noaccel eps=1e-05          0.2449 Â± 0.0032 s  same_round4=False same_topo=True  frob=4.0e-04 objgap=1.3e-06 iters=150
+  ASTRA_released eps=1e-05                     0.1576 Â± 0.0024 s  same_round4=False same_topo=True  frob=1.3e-02 objgap=1.4e-06 iters=236
+  GUTO_problem_SCS_accel eps=1e-05             0.2795 Â± 0.0044 s  same_round4=False same_topo=True  frob=3.5e-04 objgap=3.0e-06 iters=150
+  GUTO_released_SCS_noaccel eps=1e-06          0.2853 Â± 0.0110 s  same_round4=False same_topo=True  frob=1.4e-04 objgap=9.8e-07 iters=200
+  ASTRA_released eps=1e-06                     0.1955 Â± 0.0025 s  same_round4=False same_topo=True  frob=1.3e-03 objgap=1.1e-07 iters=324
+  GUTO_problem_SCS_accel eps=1e-06             0.3030 Â± 0.0030 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=175
+  GUTO_released_SCS_noaccel eps=1e-07          0.3052 Â± 0.0104 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=225
+  ASTRA_released eps=1e-07                     0.2332 Â± 0.0026 s  same_round4=False same_topo=True  frob=2.6e-04 objgap=1.7e-06 iters=409
+  GUTO_problem_SCS_accel eps=1e-07             0.3035 Â± 0.0026 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=175
+  GUTO_released_SCS_noaccel eps=1e-08          0.3393 Â± 0.0064 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=275
+  ASTRA_released eps=1e-08                     0.2719 Â± 0.0025 s  same_round4=False same_topo=True  frob=1.4e-04 objgap=7.4e-07 iters=496
+  GUTO_problem_SCS_accel eps=1e-08             0.3044 Â± 0.0039 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=175
+  GUTO_released_SCS_noaccel eps=1e-09          0.3896 Â± 0.0110 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=325
+  ASTRA_released eps=1e-09                     0.3155 Â± 0.0037 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=584
+  GUTO_problem_SCS_accel eps=1e-09             0.3557 Â± 0.0078 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=225
+  GUTO_released_SCS_noaccel eps=1e-10          0.4687 Â± 0.0196 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=425
+  ASTRA_released eps=1e-10                     0.3703 Â± 0.0052 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=673
+  GUTO_problem_SCS_accel eps=1e-10             0.3943 Â± 0.0172 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=250
+  GUTO_released_SCS_noaccel eps=1e-11          0.4733 Â± 0.0181 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=425
+  ASTRA_released eps=1e-11                     0.4221 Â± 0.0110 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=762
+  GUTO_problem_SCS_accel eps=1e-11             0.4271 Â± 0.0075 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=275
+  GUTO_released_SCS_noaccel eps=1e-12          0.4761 Â± 0.0167 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=425
+  ASTRA_released eps=1e-12                     0.4394 Â± 0.0109 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=852
+  GUTO_problem_SCS_accel eps=1e-12             0.4220 Â± 0.0110 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=275
+  GUTO_released_SCS_noaccel eps=1e-13          0.6037 Â± 0.0137 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=600
+  ASTRA_released eps=1e-13                     0.4924 Â± 0.0111 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=941
+  GUTO_problem_SCS_accel eps=1e-13             1.4361 Â± 0.0276 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1125
+  GUTO_released_SCS_noaccel eps=2e-14         74.6920 Â± 1.2580 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=100000
+  ASTRA_released eps=2e-14                     0.4952 Â± 0.0050 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=1003
+  GUTO_problem_SCS_accel eps=2e-14           122.4189 Â± 1.2431 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=100000
+  GUTO_problem_CLARABEL default                0.2902 Â± 0.0021 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=23
+  GUTO_problem_CLARABEL tol=1e-10              0.3100 Â± 0.0041 s  same_round4=True  same_topo=True  frob=0.0e+00 objgap=0.0e+00 iters=25
+  GUTO_problem_OSQP polish eps=1e-6          FAILED SolverError("Problem could not be reduced to a QP, and no conic solvers exist among candidate solvers ({'qp_solvers': ['OSQP'], 'conic_solvers': []}).")
+  GUTO_problem_OSQP polish eps=1e-9          FAILED SolverError("Problem could not be reduced to a QP, and no conic solvers exist among candidate solvers ({'qp_solvers': ['OSQP'], 'conic_solvers': []}).")
+
+SUMMARY paper_text_6x11_H+C:
+{
+ "reference": {
+  "obj": 16.217998435240613,
+  "edges": 128,
+  "status": "optimal_inaccurate"
+ },
+ "paper_protocol_eps2e-14": {
+  "GUTO_s": 74.6919991019001,
+  "ASTRA_s": 0.49524156269999364,
+  "ASTRA_speedup": 150.8193268244468,
+  "both_equal_reference": true
+ },
+ "fastest_matching_GUTO_released": {
+  "arm": "GUTO_released_SCS_noaccel eps=1e-05",
+  "mean_s": 0.2449310748001153,
+  "std_s": 0.00315584379393006
+ },
+ "fastest_matching_ASTRA_released": {
+  "arm": "ASTRA_released eps=1e-07",
+  "mean_s": 0.23324332339980175,
+  "std_s": 0.002553222538450673
+ },
+ "fastest_matching_GUTO_problem_SCS_accel": {
+  "arm": "GUTO_problem_SCS_accel eps=1e-05",
+  "mean_s": 0.2794766065998374,
+  "std_s": 0.004426945555223082
+ },
+ "fastest_matching_GUTO_problem_CLARABEL": {
+  "arm": "GUTO_problem_CLARABEL default",
+  "mean_s": 0.2901840285000617,
+  "std_s": 0.0020933878875620078
+ },
+ "fastest_matching_GUTO_problem_OSQP": null,
+ "ASTRA_speedup_vs_GUTO_released_both_at_fastest_matching": 1.0501096933020442,
+ "ASTRA_speedup_vs_GUTO_problem_SCS_accel_both_at_fastest_matching": 1.1982191066656487,
+ "ASTRA_speedup_vs_GUTO_problem_CLARABEL_both_at_fastest_matching": 1.244125766475459
+}
+
+DONE
+/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+  cells[i][c] = re.sub('\\\\\|', '|', cell)
+/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+[NbConvertApp] Converting notebook __script__.ipynb to html
+[NbConvertApp] Writing 350213 bytes to __results__.html

@@ -1,0 +1,76 @@
+{
+ "table10_code_(11,6)_H": {
+  "reference": {
+   "obj": 1.7613800877846413,
+   "edges": 128,
+   "status": "optimal_inaccurate"
+  },
+  "paper_protocol_eps2e-14": {
+   "GUTO_s": 74.95031872179997,
+   "ASTRA_s": 0.819052781399978,
+   "ASTRA_speedup": 91.50853330073556,
+   "both_equal_reference": true
+  },
+  "fastest_matching_GUTO_released": {
+   "arm": "GUTO_released_SCS_noaccel eps=1e-05",
+   "mean_s": 0.19812358129998983,
+   "std_s": 0.006151306594146077
+  },
+  "fastest_matching_ASTRA_released": {
+   "arm": "ASTRA_released eps=1e-07",
+   "mean_s": 0.36559829429999124,
+   "std_s": 0.015487205244346087
+  },
+  "fastest_matching_GUTO_problem_SCS_accel": {
+   "arm": "GUTO_problem_SCS_accel eps=1e-05",
+   "mean_s": 0.21814520960001005,
+   "std_s": 0.0018219458977788688
+  },
+  "fastest_matching_GUTO_problem_CLARABEL": {
+   "arm": "GUTO_problem_CLARABEL default",
+   "mean_s": 0.3183876097000393,
+   "std_s": 0.008958783174229833
+  },
+  "fastest_matching_GUTO_problem_OSQP": null,
+  "ASTRA_speedup_vs_GUTO_released_both_at_fastest_matching": 0.5419160438900181,
+  "ASTRA_speedup_vs_GUTO_problem_SCS_accel_both_at_fastest_matching": 0.5966800529463391,
+  "ASTRA_speedup_vs_GUTO_problem_CLARABEL_both_at_fastest_matching": 0.8708673280592134
+ },
+ "paper_text_6x11_H+C": {
+  "reference": {
+   "obj": 16.217998435240613,
+   "edges": 128,
+   "status": "optimal_inaccurate"
+  },
+  "paper_protocol_eps2e-14": {
+   "GUTO_s": 74.6919991019001,
+   "ASTRA_s": 0.49524156269999364,
+   "ASTRA_speedup": 150.8193268244468,
+   "both_equal_reference": true
+  },
+  "fastest_matching_GUTO_released": {
+   "arm": "GUTO_released_SCS_noaccel eps=1e-05",
+   "mean_s": 0.2449310748001153,
+   "std_s": 0.00315584379393006
+  },
+  "fastest_matching_ASTRA_released": {
+   "arm": "ASTRA_released eps=1e-07",
+   "mean_s": 0.23324332339980175,
+   "std_s": 0.002553222538450673
+  },
+  "fastest_matching_GUTO_problem_SCS_accel": {
+   "arm": "GUTO_problem_SCS_accel eps=1e-05",
+   "mean_s": 0.2794766065998374,
+   "std_s": 0.004426945555223082
+  },
+  "fastest_matching_GUTO_problem_CLARABEL": {
+   "arm": "GUTO_problem_CLARABEL default",
+   "mean_s": 0.2901840285000617,
+   "std_s": 0.0020933878875620078
+  },
+  "fastest_matching_GUTO_problem_OSQP": null,
+  "ASTRA_speedup_vs_GUTO_released_both_at_fastest_matching": 1.0501096933020442,
+  "ASTRA_speedup_vs_GUTO_problem_SCS_accel_both_at_fastest_matching": 1.1982191066656487,
+  "ASTRA_speedup_vs_GUTO_problem_CLARABEL_both_at_fastest_matching": 1.244125766475459
+ }
+}
