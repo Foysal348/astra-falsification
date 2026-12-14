@@ -1,0 +1,11 @@
+{
+  "claim_id": "2609.33993/table-10",
+  "reported": 2.8,
+  "measured": 0.54,
+  "metric": "ASTRA speed-up over the released GUTO, each solver stopped at the loosest tolerance that reaches the same solution (primary, Table 10 code instance); paper-text instance: 1.05",
+  "tolerance": "falsified if < 1.5x (my pre-registered rule)",
+  "verdict": "falsified",
+  "entrypoint": "falsify/astra_bench.py",
+  "raw_results": "kaggle_runs/run2/",
+  "hardware": "Kaggle CPU, 4 vCPU Intel Xeon @ 2.20GHz, 1 BLAS thread"
+}
