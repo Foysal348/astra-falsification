@@ -63,4 +63,4 @@ kaggle_runs/run2/        run output: rows.json (every arm), summary.json, versio
 
 ## Agent trace
 
-Raw Claude Code session (personal data removed): [Foysal348/neurips26-falsification-trace](https://huggingface.co/datasets/Foysal348/neurips26-falsification-trace). The GPU/CPU runs were executed on Lor Compute VMs from the prompts in `docs/` (Lor's outputs are in this repository).
+Raw Claude Code session (personal data removed): [Foysal348/neurips26-falsification-trace](https://huggingface.co/datasets/Foysal348/neurips26-falsification-trace). The runs were executed as Kaggle CPU kernels (`kaggle/`, outputs in `kaggle_runs/`).
